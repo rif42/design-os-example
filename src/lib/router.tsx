@@ -1,4 +1,6 @@
 import { createBrowserRouter } from 'react-router-dom'
+import HomePage from '@/pages/HomePage'
+import OnboardingPage from '@/pages/OnboardingPage'
 import { ProductPage } from '@/components/ProductPage'
 import { DataModelPage } from '@/components/DataModelPage'
 import { DesignPage } from '@/components/DesignPage'
@@ -11,6 +13,14 @@ import { ExportPage } from '@/components/ExportPage'
 export const router = createBrowserRouter([
   {
     path: '/',
+    element: <HomePage />,
+  },
+  {
+    path: '/onboarding',
+    element: <OnboardingPage />,
+  },
+  {
+    path: '/product',
     element: <ProductPage />,
   },
   {
